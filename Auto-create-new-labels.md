@@ -38,4 +38,4 @@ Current there are the following urgent improvements:
 * Idealy this add-in should be available on main menu, creating the labels for all project elements at once. Currently this need to be done for each element separately. 
 
 Other improvements:
-* Label comments are currently not support. This will be implemented at somepoint.
+* Label comments are currently not supported.
