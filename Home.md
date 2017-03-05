@@ -4,5 +4,5 @@
 Here you can find project roadmap, current status, and documentation for available add-ins.
 
 ## Available add-ins
-### * Auto create new labels add-in
+* Auto create new labels
 

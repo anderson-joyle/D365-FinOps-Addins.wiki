@@ -32,7 +32,10 @@ Currently this add-in covers the following elements (and sub elements):
 * View
 
 
-## 😞  Weaknesses and future improvements
+## :soon: Next improvements
 Current there are the following urgent improvements:
 * The add-in should be able to recognize all label files present into the solution, independently of which model or project. Currently the developer needs to hardcode the modules and label file names.
 * Idealy this add-in should be available on main menu, creating the labels for all project elements at once. Currently this need to be done for each element separately. 
+
+Other improvements:
+* Label comments are currently not support. This will be implemented at somepoint.
