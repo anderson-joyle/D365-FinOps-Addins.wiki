@@ -3,7 +3,7 @@
 The purpose of this add-in is allow developers to create privileges directly from menuitems.
 
 ## :runner: Executing
-Right-click on the menuitem then **Addins --> Create privileges**. A check list form will be presented. On this form developer can choose which privileges accesses levels the add-in will create.
+Right-click on the menuitem then **Addins --> Create privileges**. A check list form will be presented. On this form developer can choose which privilege access levels the add-in will create.
 >**IMPORTANT:** Each access level represents a new privilege element.
 
 ![permission_form](http://joyle.com.br/imagens/PERMISSION_FORM.PNG)
