@@ -5,5 +5,5 @@ Here you can find project roadmap, current status, and documentation for availab
 
 ## Available add-ins
 * Auto create new labels
-* Privileges from menuitem (dev)
+* Privileges from menuitem
 
