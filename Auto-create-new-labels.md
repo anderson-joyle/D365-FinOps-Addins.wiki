@@ -1,4 +1,4 @@
-# Auto create new labels
+# Introduction
 
 The purpose of this add-in is allow developers to create labels automatically, without the need to edit the label files directly. The heart of this add-in is the **prefixing** and **formating**.   
 
