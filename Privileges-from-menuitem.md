@@ -1,4 +1,4 @@
-# Privileges from menuitem
+# Introduction
 
 The purpose of this add-in is allow developers to create privileges directly from menuitems.
 
