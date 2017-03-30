@@ -33,9 +33,9 @@ Currently this add-in covers the following elements (and sub elements):
 
 
 ## :soon: Next improvements
-Current there are the following urgent improvements:
+Currently there are the following urgent improvements:
 * The add-in should be able to recognize all label files present into the solution, independently of which model or project. Currently the developer needs to hardcode the modules and label file names.
-* Idealy this add-in should be available on main menu, creating the labels for all project elements at once. Currently this need to be done for each element separately. 
+* The add-in uses Stream objects to edit the label file. It should be edited from LabelEditor class, from D365O VS extension DLLs.
 
 Other improvements:
 * Label comments are currently not supported.
