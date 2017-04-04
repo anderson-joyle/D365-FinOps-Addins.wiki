@@ -1,3 +1,0 @@
-# Lorem Ipsum
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur sed accumsan tortor. Etiam facilisis lacus a urna lobortis dignissim. Curabitur dui sapien, posuere et mi vel, varius lacinia ligula. Vivamus et nunc nunc. Sed dictum turpis sit amet metus semper faucibus. Vivamus tristique eros nulla, nec consequat sapien volutpat ac. Curabitur eget porta eros, nec scelerisque orci. Curabitur consectetur vulputate dolor, sit amet imperdiet quam. Praesent ac lectus eu tellus consequat interdum in laoreet odio. Integer orci elit, venenatis sit amet nisl porta, ultricies finibus lacus. Sed in vestibulum elit, quis euismod quam. Sed pretium justo vitae aliquet varius.
