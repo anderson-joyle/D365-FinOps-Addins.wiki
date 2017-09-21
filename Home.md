@@ -7,4 +7,5 @@ Here you can find project roadmap, current status, and documentation for availab
 * Auto create new labels
 * Build and sync
 * Privileges from menuitem
+* New field
 
