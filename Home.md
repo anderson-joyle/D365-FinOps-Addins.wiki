@@ -8,4 +8,5 @@ Here you can find project roadmap, current status, and documentation for availab
 * Build and sync
 * Privileges from menuitem
 * New field
+* Count records
 
