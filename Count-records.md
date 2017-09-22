@@ -2,7 +2,7 @@
 
 The purpose of this add-in is to count, grouping by DATAAREAID field (when it applies), the total of records of a table/table extension. It can also be executed on table relations, showing the total records between the two table (INNER JOIN only).
 
-This add-in is havely inpired (and copied) from https://github.com/Microsoft/ssms-visualstudio-addin. You are encouraged to take a close look on it.
+This add-in is havely inspired (and copied) from https://github.com/Microsoft/ssms-visualstudio-addin. You are encouraged to take a close look on it.
 
 ## :runner: Executing
 Right-click on the table/table extension/relation then **Addins --> Count records**. A info box will be presented with the results. The following images shows an info box sample:
