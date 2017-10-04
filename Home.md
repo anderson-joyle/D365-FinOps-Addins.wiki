@@ -9,4 +9,4 @@ Here you can find project roadmap, current status, and documentation for availab
 * Privileges from menuitem
 * New field
 * Count records
-
+* Create methods XML documentation
