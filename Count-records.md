@@ -12,6 +12,7 @@ The info box shows the following information:
 * Total records per company (when main table saves data per company).
 * Total records.
 * Query statement used to count.
+* By clicking YES, query statement will be opened in MSSQL Management Studio.
 
 ## :soon: Next improvements
-Kindly take a look at [issues](https://github.com/anderson-joyle/D365O-Addins/issues) page to see known bug and what needs to be fixed. Also visit [project](https://github.com/anderson-joyle/D365O-Addins/projects) page to see next improvements and roadmap.
+Kindly take a look at [issues](https://github.com/anderson-joyle/D365O-Addins/issues) page to see known bug and what needs to be fixed.
