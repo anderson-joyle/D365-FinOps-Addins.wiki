@@ -4,7 +4,7 @@ The purpose of this add-in is to create table/table extension new fields, along 
 
 ## :runner: Executing
 Right-click on the table/table extension then **Addins --> New field**. A form will be presented. On this form developer can choose properties values e.g. field name, extended data type name, label, etc.
-
+![new_field_form](http://joyle.com.br/imagens/NEW_FIELD.PNG)
 
 ## :white_check_mark: Fields and validations
 * Field type: Define new table field type.
