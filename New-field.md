@@ -7,12 +7,10 @@ Right-click on the table/table extension then **Addins --> New field**. A form w
 ![new_field_form](http://joyle.com.br/imagens/NEW_FIELD.PNG)
 
 ## :white_check_mark: Fields and validations
-* Field type: Define new table field type. Denpeing which types has been choosen, text boxes at "Specific" group may enable or disable.
+* Field type: Define new table field type.
 * Field name (*mandatory*): New table field name.
-* EDT name (*mandatory*): If it doesn't exist, a new EDT will be created. "Labels" and "Help text" values are going to be set into the new EDT. If EDT exists, "Labels" and "Help text" values are going to be set directly into the new field.
-* Extends: Define from which edt the new created edt will extends.
-* Label: Label value to be set into new edt (when edt does not exist). Will be set directly to new table field otherwise.
-* Help text: Help text value to be set into new edt (when edt does not exist). Will be set directly to new table field otherwise.
+* EDT name (*mandatory*): If it doesn't exist, a new EDT will be created. If EDT exists. You can either choose from combobox or type a new name.
+* Extends: Define from which EDT the newly created one will extend.
 
 ## :soon: Next improvements
-Kindly take a look at [issues](https://github.com/anderson-joyle/D365O-Addins/issues) page to see known bug and what needs to be fixed. Also visit [project](https://github.com/anderson-joyle/D365O-Addins/projects) page to see next improvements and roadmap.
+Kindly take a look at [issues](https://github.com/anderson-joyle/D365O-Addins/issues) page to see known bug and what needs to be fixed.
